@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SG HOME VPN — Your Internet. Your Freedom. Your Security.</title>
+  <meta name="description" content="Official SG Home VPN website. Download the Android app with VLESS, SSH WebSocket, IPv6 Dual-Stack, Split Tunneling, and live Speed Test Lab." />
+  <meta property="og:title" content="SG HOME VPN — Cyberverse 2026" />
+  <meta property="og:description" content="Smart, secure VLESS &amp; SSH VPN connectivity for Android. Import configurations via clipboard or QR code and connect in one tap." />
+  <meta property="og:image" content="./Neon%20Orbital%20S%20App%20Icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./Neon%20Orbital%20S%20App%20Icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <canvas id="cyberBg" aria-hidden="true"></canvas>
+
+  <header class="nav-wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">
+        <img src="./Neon%20Orbital%20S%20App%20Icon.png" alt="SG Home VPN Logo" />
+        <span>SG HOME VPN</span>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#packages">Packages</a>
+        <a href="#download">Download</a>
+        <a href="#about">About</a>
+        <a href="#support">Support</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn-primary btn-pill" href="./download.html">Download App</a>
+        <button id="menuBtn" class="menu-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#packages">Packages</a>
+      <a href="#download">Download</a>
+      <a href="#about">About</a>
+      <a href="#support">Support</a>
+      <a href="https://paid.sghome.space" target="_blank" rel="noopener">VIP Store</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. HERO -->
+    <section id="home" class="container hero">
+      <div>
+        <div class="hero-badge">⚡ SG HOME VPN • ANDROID v1.0.0</div>
+        <h1>
+          Your Internet.<br />
+          Your Freedom.<br />
+          <span class="gradient-text">Your Security.</span>
+        </h1>
+        <p class="hero-sub">
+          Experience a smarter way to connect with SG HOME VPN. Discover encrypted VLESS &amp; SSH WebSocket
+          connectivity, IPv6 dual-stack routing, and a seamless Apple Liquid Glass mobile experience.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/weranganimsara/SG-Home-VPN-App/releases/latest/download/app-debug.apk">
+            ⬇ Download App (APK)
+          </a>
+          <a class="btn-glass" href="#features">Explore Features</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="float-chip chip-top">🛡️ VLESS • SSH-WS • IPv6</div>
+        <div class="phone-showcase">
+          <img src="./screenshots/home.png" alt="SG Home VPN Android App Command Center" />
+        </div>
+        <div class="float-chip chip-bot">⚡ Live Tunnel Telemetry</div>
+      </div>
+    </section>
+
+    <!-- 02. PRODUCT FEATURES -->
+    <section id="features" class="container">
+      <div class="section-head">
+        <div class="eyebrow">CORE CAPABILITIES</div>
+        <h2>Engineered for Modern Connectivity</h2>
+        <p>Every feature in SG HOME VPN is backed by native Android VpnService and Xray-core routing.</p>
+      </div>
+      <div class="grid-4">
+        <article class="glass-card">
+          <div class="icon-badge">🔐</div>
+          <h3>SSH Connectivity</h3>
+          <p>Built-in JSch + WebSocket HTTP Upgrade tunneling for compatible SSH servers and payloads.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">🚀</div>
+          <h3>VLESS Connectivity</h3>
+          <p>Native Xray-core VLESS support across WS, TLS, Reality, TCP, and gRPC transports.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">🛡️</div>
+          <h3>Secure VPN Connection</h3>
+          <p>System-level Android TUN interface routing IPv4 and IPv6 traffic through your chosen tunnel.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">⚡</div>
+          <h3>Fast Network Experience</h3>
+          <p>Lightweight Kotlin architecture with minimal overhead and low battery consumption.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">🔁</div>
+          <h3>Multiple Configurations</h3>
+          <p>Save multiple profiles, mark Favorites, and switch between configurations in a single tap.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">📷</div>
+          <h3>Easy Config Import</h3>
+          <p>Import <code style="color:var(--cyan)">vless://</code> and <code style="color:var(--cyan)">ssh://</code> links instantly via clipboard paste or QR code scanner.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">📊</div>
+          <h3>Connection Monitoring</h3>
+          <p>Live Download/Upload throughput sparklines, session timer, Public IP checker, and Speed Test Lab.</p>
+        </article>
+        <article class="glass-card">
+          <div class="icon-badge">✨</div>
+          <h3>Liquid Glass Mobile App</h3>
+          <p>Adaptive Dark &amp; Light frosted glass UI with Split Tunneling, custom DNS, and haptic controls.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03. GLOBAL NETWORK EXPERIENCE -->
+    <section class="container">
+      <div class="net-panel">
+        <div>
+          <div class="eyebrow" style="color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.2px;margin-bottom:8px;">
+            ARCHITECTURE ILLUSTRATION
+          </div>
+          <h2 style="font-size:28px;font-weight:800;margin-bottom:12px;">Smart Tunnel Routing &amp; Explorer</h2>
+          <p style="color:var(--muted);font-size:14.5px;margin-bottom:18px;">
+            SG HOME VPN routes your device traffic through your configured VLESS or SSH endpoint while letting you
+            measure real TCP latency across your saved configurations inside the Global Server Explorer.
+          </p>
+          <p style="color:var(--muted);font-size:12.5px;">
+            * Conceptual product illustration — actual server endpoints and latencies depend on your imported or purchased configurations.
+          </p>
+        </div>
+        <div>
+          <svg class="net-svg" viewBox="0 0 420 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Network routing illustration">
+            <defs>
+              <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <g stroke="rgba(56,189,248,0.12)" stroke-width="1">
+              <line x1="0" y1="60" x2="420" y2="60" />
+              <line x1="0" y1="120" x2="420" y2="120" />
+              <line x1="0" y1="180" x2="420" y2="180" />
+              <line x1="105" y1="0" x2="105" y2="240" />
+              <line x1="210" y1="0" x2="210" y2="240" />
+              <line x1="315" y1="0" x2="315" y2="240" />
+            </g>
+            <path d="M70 165 Q 150 55 230 110 T 355 75" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6 5">
+              <animate attributeName="stroke-dashoffset" from="44" to="0" dur="2s" repeatCount="indefinite" />
+            </path>
+            <path d="M70 165 Q 180 190 310 155" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 5">
+              <animate attributeName="stroke-dashoffset" from="40" to="0" dur="2.6s" repeatCount="indefinite" />
+            </path>
+            <circle cx="70" cy="165" r="22" fill="url(#nodeGlow)" />
+            <circle cx="70" cy="165" r="6" fill="#f8fafc" />
+            <circle cx="230" cy="110" r="18" fill="url(#nodeGlow)" />
+            <circle cx="230" cy="110" r="5" fill="#38bdf8" />
+            <circle cx="355" cy="75" r="22" fill="url(#nodeGlow)" />
+            <circle cx="355" cy="75" r="6" fill="#34d399" />
+            <circle cx="310" cy="155" r="5" fill="#8b5cf6" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. REAL APP SCREENSHOTS -->
+    <section class="container">
+      <div class="section-head">
+        <div class="eyebrow">REAL ANDROID INTERFACE</div>
+        <h2>Inside SG HOME VPN</h2>
+        <p>Actual screenshots captured directly from the Android application.</p>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card shot-card">
+          <img src="./screenshots/home.png" alt="SG Home VPN Command Center" />
+          <span>1-Click Command Center</span>
+        </div>
+        <div class="glass-card shot-card">
+          <img src="./screenshots/configs.png" alt="SG Home VPN Config Manager" />
+          <span>VLESS / SSH &amp; QR Import</span>
+        </div>
+        <div class="glass-card shot-card">
+          <img src="./screenshots/speed.png" alt="SG Home VPN Speed Test Lab" />
+          <span>Speed Test Lab</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. PACKAGES & PRICING -->
+    <section id="packages" class="container">
+      <div class="section-head">
+        <div class="eyebrow">VIP PACKAGES</div>
+        <h2>Choose Your Network Package</h2>
+        <p>Select your ISP category below and view live pricing &amp; instant checkout on our official store.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="dialog">Dialog</button>
+        <button class="tab-btn" data-tab="mobitel">Mobitel</button>
+        <button class="tab-btn" data-tab="slt">SLT</button>
+        <button class="tab-btn" data-tab="hutch">Hutch</button>
+      </div>
+
+      <div id="tab-dialog" class="pkg-list active">
+        <div class="glass-card">
+          <span class="pkg-tag">AVAILABLE • LIVE STORE</span>
+          <h3>Dialog Zoom Packages</h3>
+          <p>Optimized VLESS WebSocket bypass configurations tailored for Dialog 4G Zoom plans.</p>
+          <ul class="pkg-features">
+            <li>✓ VLESS protocol support</li>
+            <li>✓ Instant delivery via paid.sghome.space</li>
+            <li>✓ 1-Click import into SG Home VPN App</li>
+          </ul>
+          <a class="btn-primary" style="width:100%" href="https://paid.sghome.space" target="_blank" rel="noopener">View Live Price &amp; Buy</a>
+        </div>
+      </div>
+
+      <div id="tab-mobitel" class="pkg-list">
+        <div class="glass-card">
+          <span class="pkg-tag">AVAILABLE • LIVE STORE</span>
+          <h3>Mobitel Zoom &amp; All IP</h3>
+          <p>Flexible VLESS and SSH WebSocket configurations for Mobitel Android &amp; Apple users.</p>
+          <ul class="pkg-features">
+            <li>✓ VLESS &amp; SSH-WS support</li>
+            <li>✓ Works with SG Home VPN App</li>
+            <li>✓ Instant setup on paid.sghome.space</li>
+          </ul>
+          <a class="btn-primary" style="width:100%" href="https://paid.sghome.space" target="_blank" rel="noopener">View Live Price &amp; Buy</a>
+        </div>
+      </div>
+
+      <div id="tab-slt" class="pkg-list">
+        <div class="glass-card">
+          <span class="pkg-tag">AVAILABLE • LIVE STORE</span>
+          <h3>SLT Fibre / Zoom</h3>
+          <p>Low-latency VLESS configurations engineered for SLT Fibre and 4G Zoom connections.</p>
+          <ul class="pkg-features">
+            <li>✓ High-throughput VLESS tunnel</li>
+            <li>✓ IPv4 &amp; IPv6 dual-stack compatible</li>
+            <li>✓ Live plans at paid.sghome.space</li>
+          </ul>
+          <a class="btn-primary" style="width:100%" href="https://paid.sghome.space" target="_blank" rel="noopener">View Live Price &amp; Buy</a>
+        </div>
+      </div>
+
+      <div id="tab-hutch" class="pkg-list">
+        <div class="glass-card">
+          <span class="pkg-tag">AVAILABLE • LIVE STORE</span>
+          <h3>Hutch Gaming &amp; Zoom</h3>
+          <p>Stable VLESS bypass configurations designed for Hutch Gaming and Zoom packages.</p>
+          <ul class="pkg-features">
+            <li>✓ VLESS tunnel stability</li>
+            <li>✓ Split Tunneling compatible</li>
+            <li>✓ Live plans at paid.sghome.space</li>
+          </ul>
+          <a class="btn-primary" style="width:100%" href="https://paid.sghome.space" target="_blank" rel="noopener">View Live Price &amp; Buy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. MOBILE APP DOWNLOAD -->
+    <section id="download" class="container">
+      <div class="dl-panel">
+        <div>
+          <div class="eyebrow" style="color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:1.2px;margin-bottom:8px;">
+            ANDROID DOWNLOAD • v1.0.0
+          </div>
+          <h2 style="font-size:30px;font-weight:800;margin-bottom:10px;">Get SG HOME VPN for Android</h2>
+          <p style="color:var(--muted);font-size:14.5px;margin-bottom:18px;">
+            Requires Android 7.0+. Includes Xray-core VLESS, Falcon SSH-WS, IPv6 Dual-Stack, QR Scanner,
+            Security Center, Split Tunneling, and Live Speed Test Lab.
+          </p>
+          <div class="cta-row" style="margin-bottom:16px;">
+            <a class="btn-primary" href="https://github.com/weranganimsara/SG-Home-VPN-App/releases/latest/download/app-debug.apk">
+              ⬇ Download SG-Home-VPN.apk
+            </a>
+            <a class="btn-glass" href="./download.html">Install Guide &amp; Notes</a>
+          </div>
+          <p style="color:var(--muted);font-size:12.5px;">
+            Install steps: Download APK → Allow "Install unknown apps" → Open Configs tab → Paste or scan your link → Connect.
+          </p>
+        </div>
+        <div style="text-align:center;">
+          <div class="qr-box">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://github.com/weranganimsara/SG-Home-VPN-App/releases/latest/download/app-debug.apk" alt="QR Code to download SG Home VPN APK" />
+          </div>
+          <div style="margin-top:10px;font-size:12px;color:var(--muted);font-weight:600;">Scan on Android to download APK</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. SECURITY & ABOUT -->
+    <section id="about" class="container">
+      <div class="grid-2">
+        <div class="glass-card">
+          <div class="icon-badge">🔒</div>
+          <h3>Security &amp; Privacy</h3>
+          <p style="margin-bottom:10px;">
+            SG HOME VPN uses encrypted VLESS (TLS/Reality/WS) and SSH WebSocket tunnels through Android's
+            official <code style="color:var(--cyan)">VpnService</code> interface to protect traffic between your device and your configured endpoint.
+          </p>
+          <p>
+            You can verify your current Public IP, select TCP DNS resolvers (Cloudflare, Google, Quad9), and
+            control per-app routing with Split Tunneling.
+          </p>
+        </div>
+        <div class="glass-card">
+          <div class="icon-badge">🌐</div>
+          <h3>About SG HOME VPN</h3>
+          <p style="margin-bottom:10px;">
+            Built to give users in Sri Lanka and beyond a clean, modern, and reliable 1-click VPN client without
+            cluttered interfaces or unreliable workarounds.
+          </p>
+          <p>
+            Our vision combines native Android performance with a refined Apple Liquid Glass aesthetic and
+            transparent configuration management.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. SUPPORT & FAQ -->
+    <section id="support" class="container">
+      <div class="section-head">
+        <div class="eyebrow">SUPPORT CENTER</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Search installation, configuration, and troubleshooting guides.</p>
+      </div>
+
+      <input id="faqSearch" class="faq-search" type="search" placeholder="Search FAQs (e.g., VLESS, SSH, IPv6, install, speed test)..." aria-label="Search FAQs" />
+
+      <div style="max-width:780px;margin:0 auto;">
+        <div class="glass-card faq-item">
+          <div class="faq-q"><span>How do I import a VLESS or SSH configuration?</span><span>+</span></div>
+          <div class="faq-a">Open the <b>Configs</b> tab in SG HOME VPN, tap <b>Paste</b> (or the QR Scanner icon), then tap <b>Import</b>. Select the configuration and press the central Connect orb on the Home tab.</div>
+        </div>
+        <div class="glass-card faq-item">
+          <div class="faq-q"><span>Does SG HOME VPN support IPv6 bypass configurations?</span><span>+</span></div>
+          <div class="faq-a">Yes. SG HOME VPN configures dual-stack IPv4 and IPv6 TUN routing (<code style="color:var(--cyan)">::/0</code>) along with IPv6 DNS support.</div>
+        </div>
+        <div class="glass-card faq-item">
+          <div class="faq-q"><span>How does Split Tunneling work?</span><span>+</span></div>
+          <div class="faq-a">Open <b>Security</b> from the Home screen → <b>Split Tunneling (App Bypass)</b> and toggle any installed app you want to connect directly outside the VPN tunnel.</div>
+        </div>
+        <div class="glass-card faq-item">
+          <div class="faq-q"><span>Where can I purchase VIP packages or get live support?</span><span>+</span></div>
+          <div class="faq-a">Visit our official store at <a href="https://paid.sghome.space" target="_blank" rel="noopener" style="color:var(--cyan)">paid.sghome.space</a> for live Dialog, Mobitel, SLT, and Hutch packages and customer support.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#home" style="margin-bottom:10px;">
+            <img src="./Neon%20Orbital%20S%20App%20Icon.png" alt="SG Home VPN" />
+            <span>SG HOME VPN</span>
+          </a>
+          <p style="color:var(--muted);font-size:13px;max-width:300px;">
+            Next-generation 1-Click Android VPN powered by Xray-core VLESS, SSH WebSocket, and IPv6 Dual-Stack routing.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#packages">Packages</a>
+          <a href="#download">Download APK</a>
+          <a href="./download.html">Release Notes</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#about">About</a>
+          <a href="#support">Support &amp; FAQ</a>
+          <a href="https://paid.sghome.space" target="_blank" rel="noopener">VIP Store</a>
+          <a href="https://github.com/weranganimsara/SG-Home-VPN-App" target="_blank" rel="noopener">GitHub Repo</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="javascript:void(0)" onclick="openLegalModal('Privacy Policy', 'SG HOME VPN processes your VPN tunnel locally on your device using Android VpnService. Imported VLESS/SSH configurations and app settings are stored locally in Android SharedPreferences on your device.')">Privacy Policy</a>
+          <a href="javascript:void(0)" onclick="openLegalModal('Terms & Conditions', 'By using SG HOME VPN, you agree to use the application in compliance with applicable local laws and network operator terms. Package availability and pricing are governed by paid.sghome.space.')">Terms &amp; Conditions</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SG HOME VPN. All rights reserved.</span>
+        <span>Android v1.0.0 • Built with Cyberverse Liquid Glass</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="legalModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <h3 id="modalTitle" style="margin-bottom:10px;font-size:20px;"></h3>
+      <p id="modalBody" style="color:var(--muted);font-size:14px;line-height:1.6;margin-bottom:20px;"></p>
+      <button class="btn-primary" onclick="closeLegalModal()">Close</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
